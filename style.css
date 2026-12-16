@@ -1,9 +1,9 @@
 /* General Settings */
 :root {
-    --primary-color: #2563eb;
-    --bg-color: #ffffff;
-    --text-color: #1e293b;
-    --card-color: #f1f5f9;
+     --primary-color: #ffffff;
+    --bg-color: #2a1b4d;
+    --text-color: #f5f3ff;
+    --card-color: rgba(255, 255, 255, 0.08);
 }
 
 * {
@@ -13,9 +13,10 @@
 }
 
 body {
-    background-color: var(--bg-color);
+     background: linear-gradient(135deg, #3b1d5e, #1e2547) fixed;
     color: var(--text-color);
     font-family: Arial, sans-serif;
+    min-height: 100vh;
 }
 
 /* Navbar */
@@ -157,3 +158,23 @@ footer {
 footer p {
     margin: 0;
 }
+////
+.navbar { background: transparent; box-shadow: none; padding: 20px 0; }
+.nav-link.active { color: #fff !important; border-bottom: 2px solid #fff; border-radius: 0; }
+.btn-primary {
+    --bs-btn-bg: #fff;
+    --bs-btn-border-color: #fff;
+    --bs-btn-color: #2a1b4d;
+    --bs-btn-hover-bg: #ede9fe;
+    --bs-btn-hover-border-color: #ede9fe;
+    --bs-btn-hover-color: #2a1b4d;
+}
+.btn-outline-dark,
+.btn-outline-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-border-color: #fff;
+    --bs-btn-hover-bg: #fff;
+    --bs-btn-hover-color: #2a1b4d;
+    --bs-btn-hover-border-color: #fff;
+}
+.text-primary { color: #c4b5fd !important; }
