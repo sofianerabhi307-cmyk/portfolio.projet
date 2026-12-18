@@ -18,6 +18,9 @@ body {
     font-family: Arial, sans-serif;
     min-height: 100vh;
 }
+h1, h2, h3 {
+    font-weight: bold;
+}
 
 /* Navbar */
 .navbar {
@@ -94,7 +97,7 @@ body {
 }
 
 .btn-primary:hover {
-    background-color: #1d4ed8;
+    background-color: #c1c1c1;
 }
 
 /* Contact Page */
@@ -148,6 +151,67 @@ body {
 .contact-card a:hover {
     text-decoration: underline;
 }
+
+
+
+
+
+.projets-section {
+    padding: 80px 0;
+    min-height: 75vh;
+}
+
+.titre-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sur-titre {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.projets-grille {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.carte-projet {
+    background-color: var(--card-color);
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.3s ease;
+}
+
+.carte-projet:hover {
+    transform: translateY(-5px);
+}
+
+.technos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+
+.technos li {
+    border: 1px solid var(--text-color);
+    border-radius: 20px;
+    padding: 2px 12px;
+    font-size: 14px;
+}
+
+.lien-projet {
+    margin-top: auto;
+    color: var(--primary-color);
+}
 footer {
     text-align: center;
     padding: 24px 16px;
@@ -158,7 +222,11 @@ footer {
 footer p {
     margin: 0;
 }
-////
+
+
+
+
+
 .navbar { background: transparent; box-shadow: none; padding: 20px 0; }
 .nav-link.active { color: #fff !important; border-bottom: 2px solid #fff; border-radius: 0; }
 .btn-primary {
@@ -178,3 +246,13 @@ footer p {
     --bs-btn-hover-border-color: #fff;
 }
 .text-primary { color: #c4b5fd !important; }
+
+
+
+
+
+@media (max-width: 768px) {
+    .projets-grille {
+        grid-template-columns: 1fr;
+    }
+}
