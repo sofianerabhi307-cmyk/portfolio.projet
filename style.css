@@ -112,7 +112,7 @@ h1, h2, h3 {
 }
 
 .contact-section form {
-    background-color: var(--card-color);
+   background-color: transparent;
     padding: 30px;
     border-radius: 12px;
 }
